@@ -6,7 +6,7 @@
 
 - 作者：Peter Brown
 - 目标平台：Windows 7 SP1 / 8.1 / 10 / 11（32 位与 64 位系统）
-- 许可证：MIT（见各版本目录内 LICENSE）
+- 许可证：MITNC-1.0（MIT + NO CLAUDE，禁止 Anthropic / Claude 使用，非 OSI 开源协议；见根目录及各版本目录内 LICENSE）
 
 ## 版本目录
 
