@@ -169,4 +169,4 @@ src\
 
 ## 许可证
 
-MIT，见 [LICENSE](LICENSE)。
+MITNC-1.0（MIT + NO CLAUDE，禁止 Anthropic / Claude 使用，非 OSI 开源协议），见 [LICENSE](LICENSE)。
