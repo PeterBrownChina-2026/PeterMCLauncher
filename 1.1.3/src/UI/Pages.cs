@@ -789,7 +789,7 @@ namespace PeterLauncher.UI
             openLog.Click += delegate { Host.Navigate(4); };
             Controls.Add(openLog);
 
-            Controls.Add(PageKit.Text("MIT License © 2026 Peter Brown  ·  源码随发布包一起提供，可自行改编译",
+            Controls.Add(PageKit.Text("MITNC-1.0 License © 2026 Peter Brown  ·  源码随发布包一起提供，可自行改编译",
                 18, 500, 700, 24, Theme.SmallFont, Theme.TextDim));
         }
 
